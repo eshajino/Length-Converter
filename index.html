@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Length Converter</title>
+</head>
+<style>
+body{
+background-image:url(https://unittoolbox.com/images/featured/length-converter.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+}
+button{
+background-color: #B4E1EB;
+border-radius: 16px;
+border:3px solid #293681;
+}
+</style>
+<body>
+<center>
+<h1>Kilometers to Miles Converter</h1>
+<label>Enter distance in kilometers</label>
+<input id="km" type="number" placeholder="Enter Kilometers">
+<button onclick="lengthCoverter()">Convert to Miles</button>
+<h3 id="result"></h3>
+</center>
+<script>
+function lengthCoverter(){
+let kminput = document.getElementById("km").value;
+if(kminput === ""){
+    alert("Please Enter A Value");
+    return;
+}
+const miles = (kminput*0.621371)
+document.getElementById("result").innerHTML = `${kminput} kilometers is approximately equals to ${miles} miles`;
+}
+    </script>
+</body>
+</html>
